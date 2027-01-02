@@ -1,10 +1,11 @@
 {
   "name": "Street Empire",
   "platform": "web",
-  "version": "0.2.30",
-  "versionCode": 38,
-  "pckBytes": 50667924,
-  "sourceCommit": "8d280a8",
-  "builtAt": "2027-01-02T00:28:34Z",
-  "note": "Web export of the same code that produced the Android 0.2.30 build. Texture compression off for the web export, which keeps the pack under the 100 MiB GitHub limit."
+  "version": "0.2.31",
+  "versionCode": 39,
+  "pckBytes": 50667764,
+  "pckSha256": "e509d73ae160c2609a1bf6a027a80ace96925e0550711c6ba7c5b82ed968c2b7",
+  "sourceCommit": "b714f4f",
+  "builtAt": "2027-01-02T06:02:00Z",
+  "note": "Web export of the 0.2.31 code (HUD missing-icon fix). Same build as the 0.2.31 Android APKs."
 }
