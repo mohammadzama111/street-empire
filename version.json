@@ -1,0 +1,10 @@
+{
+  "name": "Street Empire",
+  "platform": "web",
+  "version": "0.2.30",
+  "versionCode": 38,
+  "pckBytes": 50667860,
+  "sourceCommit": "cbbb456",
+  "builtAt": "2027-01-02T00:28:34Z",
+  "note": "Web export of the same code that produced the Android 0.2.30 build. Texture compression off for the web export, which keeps the pack under the 100 MiB GitHub limit."
+}
